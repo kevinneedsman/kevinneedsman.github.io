@@ -333,18 +333,18 @@
     0% { transform: translate(0, 0) scale(1); }
     100% { transform: translate(260px, -120px) scale(1.4); }
   }
-  /* Fixed full-page kangkong. Oversized so the slow pan and zoom never shows an edge. */
+  /* Fixed full-page bananas. Oversized so the slow pan and zoom never shows an edge. */
   body::before {
     content: "";
     position: fixed;
     inset: -22%;
     z-index: -1;
     pointer-events: none;
-    background: #123024 url("kangkong.jpg") center center / cover no-repeat;
-    animation: kangkong-drift 18s ease-in-out infinite alternate;
+    background: #c9a227 url("bananas.jpg") center center / cover no-repeat;
+    animation: banana-drift 18s ease-in-out infinite alternate;
     animation-delay: -9s;
   }
-  @keyframes kangkong-drift {
+  @keyframes banana-drift {
     0% { transform: scale(1.08) translate3d(-2.6%, 1.4%, 0); }
     100% { transform: scale(1.18) translate3d(2.6%, -1.6%, 0); }
   }
@@ -801,7 +801,7 @@
     .btn, .chevron, .downloads-chevron, .tab { transition: none; }
     body::before { animation: none; transform: none; inset: 0; }
   }
-  /* The hero scrim sits on the same fixed kangkong layer as the rest of the page. */
+  /* The hero scrim sits on the same fixed banana layer as the rest of the page. */
   .hero { background: transparent; animation: none; }
   .hero-shade {
     position: absolute; inset: 0; z-index: 1; pointer-events: none;
