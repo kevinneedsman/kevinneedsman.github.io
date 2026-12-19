@@ -333,20 +333,26 @@
     0% { transform: translate(0, 0) scale(1); }
     100% { transform: translate(260px, -120px) scale(1.4); }
   }
-  /* Fixed full-page bananas. Oversized so the slow pan and zoom never shows an edge. */
+  /* Fixed full-page bananas. Fit the packed width and tile so desktop and
+     phones both show dozens of bananas. Oversized so the slow pan never
+     shows an edge. */
   body::before {
     content: "";
     position: fixed;
-    inset: -22%;
+    inset: -18%;
     z-index: -1;
     pointer-events: none;
-    background: #c9a227 url("bananas.jpg") center center / cover no-repeat;
+    background-color: #d4b02a;
+    background-image: url("bananas.jpg");
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
     animation: banana-drift 18s ease-in-out infinite alternate;
     animation-delay: -9s;
   }
   @keyframes banana-drift {
-    0% { transform: scale(1.08) translate3d(-2.6%, 1.4%, 0); }
-    100% { transform: scale(1.18) translate3d(2.6%, -1.6%, 0); }
+    0% { transform: scale(1.04) translate3d(-1.8%, 1%, 0); }
+    100% { transform: scale(1.1) translate3d(1.8%, -1.2%, 0); }
   }
   .hero-inner {
     position: relative;
