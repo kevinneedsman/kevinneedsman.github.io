@@ -333,9 +333,9 @@
     0% { transform: translate(0, 0) scale(1); }
     100% { transform: translate(260px, -120px) scale(1.4); }
   }
-  /* Fixed full-page bananas. Fit the packed width and tile so desktop and
-     phones both show dozens of bananas. Oversized so the slow pan never
-     shows an edge. */
+  /* Fixed full-page bananas. bananas-field.jpg is the packed bananas.jpg photo
+     extended into a tall field, fitted to the full width so desktop and phones
+     both show dozens of bananas. Oversized so the slow pan never shows an edge. */
   body::before {
     content: "";
     position: fixed;
@@ -343,8 +343,8 @@
     z-index: -1;
     pointer-events: none;
     background-color: #d4b02a;
-    background-image: url("bananas.jpg");
-    background-repeat: repeat;
+    background-image: url("bananas-field.jpg");
+    background-repeat: no-repeat;
     background-position: center top;
     background-size: 100% auto;
     animation: banana-drift 18s ease-in-out infinite alternate;

@@ -10,7 +10,7 @@ var OFFLINE_PAGE = '/index.html';
 var PRECACHE = [
   '/index.html',
   '/photo.jpg',
-  '/bananas.jpg',
+  '/bananas-field.jpg',
   '/icon-192.png',
   '/icon-512.png',
   '/icon-maskable-512.png',
@@ -21,7 +21,7 @@ var PRECACHE = [
 
 var CACHE_FIRST_FILES = [
   '/photo.jpg',
-  '/bananas.jpg',
+  '/bananas-field.jpg',
   '/icon-192.png',
   '/icon-512.png',
   '/icon-maskable-512.png',
